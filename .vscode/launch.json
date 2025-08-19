@@ -1,0 +1,32 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "LOCAL-ICEBREAKER",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/ice_breaker.py",
+            "console": "integratedTerminal"
+                ,
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "PYTHONPATH": "${workspaceFolder}"
+                }
+        }
+            ,
+            {
+                "name": "Run linkedin_lookup_agent.py",
+                "type": "python",
+                "request": "launch",
+                "program": "${workspaceFolder}/agents/linkedin_lookup_agent.py",
+                "console": "integratedTerminal",
+                "cwd": "${workspaceFolder}"
+                    ,
+                    "env": {
+                        "PYTHONPATH": "${workspaceFolder}"
+                    }
+            }
+    ]
+}
